@@ -1,4 +1,4 @@
-# Linux
+## Linux
 
 First, you'll need to install the following packages :
 
@@ -26,3 +26,7 @@ Configure and compile :
 
 `cmake ..`
 `make`
+
+## Windows
+
+## Mac
