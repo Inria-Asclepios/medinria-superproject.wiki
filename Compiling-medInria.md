@@ -2,7 +2,7 @@
 
 First, you'll need to install the following packages :
 
-`sudo aptitude install gcc g++ git subversion cmake qt4-dev-tools`
+`sudo aptitude install gcc g++ git subversion cmake qt4-dev-tools libxt-dev`
 
 Make sure your version of cmake is 2.8.10 or higher :
 
