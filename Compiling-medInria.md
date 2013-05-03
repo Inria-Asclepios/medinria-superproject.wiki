@@ -69,5 +69,5 @@ It will take a while.
 
 When it's done, you can run it using :
 
-Linux & Mac : `./medInria.sh`
+Linux & Mac : `./medInria.sh`  
 Windows : `medInria.bat`
