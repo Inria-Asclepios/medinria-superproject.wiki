@@ -38,7 +38,7 @@ If not, you will need to install the latest version from <http://www.cmake.org/c
 ### Mac
 
 * XCode 4
-* CMake 2.8.10+
+* CMake 2.8.9 (recommended instead of 2.8.10 for OSX 10.8)
 * Qt 4 (Qt 5 is currently unsupported)
 
 ## Compiling
@@ -65,9 +65,7 @@ And finally, compile :
 
 `cmake --build . --config RelWithDebInfo`
 
-It will take a while.
-
-When it's done, you can run it using :
+It will take a while. When it's done, you can run it using :
 
 Linux & Mac : `./medInria.sh`  
 Windows : `medInria.bat`
