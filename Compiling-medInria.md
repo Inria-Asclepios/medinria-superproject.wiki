@@ -55,10 +55,19 @@ Enter the build directory :
 
 `cd build`
 
-Configure and compile :
+Configure :
 
 `cmake ..`
 
-You may want to run cmake-gui or ccmake if you need to fill in variables, such as the path to qmake on Windows.
+You may want to run cmake-gui or ccmake instead if you need to fill in variables, such as the path to qmake on Windows.
+
+And finally, compile :
 
 `cmake --build . --config RelWithDebInfo`
+
+It will take a while.
+
+When it's done, you can run it using :
+
+Linux & Mac : `./medInria.sh`
+Windows : `medInria.bat`
