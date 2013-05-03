@@ -68,4 +68,4 @@ And finally, compile :
 It will take a while. When it's done, you can run it using :
 
 Linux & Mac : `./medInria.sh`  
-Windows : `medInria.bat RelWithDebinfo` or to open in Visual Studio : `medInria-dev.bat`
+Windows : `medInria.bat RelWithDebInfo` or to open in Visual Studio : `medInria-dev.bat`
