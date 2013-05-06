@@ -41,7 +41,7 @@ If not, you will need to install the latest version from <http://www.cmake.org/c
 * CMake 2.8.9 (recommended instead of 2.8.10 for OSX 10.8)
 * Qt 4 (Qt 5 is currently unsupported)
 
-## Compiling
+## Compiling medInria in 5 steps
 
 1. Get the superproject's sources
 
