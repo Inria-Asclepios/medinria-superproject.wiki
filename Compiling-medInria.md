@@ -45,25 +45,26 @@ If not, you will need to install the latest version from <http://www.cmake.org/c
 
 1. Get the superproject's sources
 
-`git clone https://github.com/medInria/medinria-superproject.git`
+    `git clone https://github.com/medInria/medinria-superproject.git`
 
 2. Go into medinria-superproject, and create a build directory 
 
-`cd medinria-superproject && mkdir build`
+    `cd medinria-superproject && mkdir build`
 
 3. Enter the build directory : 
 
-`cd build`
+    `cd build`
 
 4. Configure
 
-`cmake ..`
+    `cmake ..`
 
-You may want to run cmake-gui or ccmake instead if you need to fill in variables, such as the path to qmake on Windows.
+    You may want to run cmake-gui or ccmake instead if you need to fill in variables, such as the path to qmake on Windows.
 
 5. Compile
 
-`cmake --build . --config RelWithDebInfo`
+    `cmake --build . --config RelWithDebInfo`
+
 
 It will take a while. When it's done, you can run it using :
 
