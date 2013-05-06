@@ -1,5 +1,20 @@
 ## Pre-requisites
 
+### Windows
+
+* Visual Studio Professional 2010 (2008 should work, 2012 is unsupported at the moment)
+* DirectX SDK (http://www.microsoft.com/en-us/download/details.aspx?id=6812)
+* CMake 2.8.10+ (during installation, click Yes to add to path)
+* gitbash (same, add to path manually if necessary)
+* Subversion (same, add to path manually if necessary)
+* Qt 4 (Qt 5 is currently unsupported)
+
+### Mac
+
+* XCode 4
+* CMake 2.8.9 (recommended instead of 2.8.10 for OSX 10.8)
+* Qt 4 (Qt 5 is currently unsupported)
+
 ### Linux
 
 You'll need to install the appropriate packages that provide the following software :
@@ -25,21 +40,6 @@ Make sure your version of cmake is 2.8.10 or higher :
 `cmake --version`
 
 If not, you will need to install the latest version from <http://www.cmake.org/cmake/resources/software.html>
-
-### Windows
-
-* Visual Studio Professional 2010 (2008 should work, 2012 is unsupported at the moment)
-* DirectX SDK (http://www.microsoft.com/en-us/download/details.aspx?id=6812)
-* CMake 2.8.10+ (during installation, click Yes to add to path)
-* gitbash (same, add to path manually if necessary)
-* Subversion (same, add to path manually if necessary)
-* Qt 4 (Qt 5 is currently unsupported)
-
-### Mac
-
-* XCode 4
-* CMake 2.8.9 (recommended instead of 2.8.10 for OSX 10.8)
-* Qt 4 (Qt 5 is currently unsupported)
 
 ## Compiling medInria in 5 steps
 
