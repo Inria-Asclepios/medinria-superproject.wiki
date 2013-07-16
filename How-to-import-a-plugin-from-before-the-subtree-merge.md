@@ -14,7 +14,7 @@ So, you want to import a plugin written before the Big Subtree Merge. Here's how
 
 4. Rebase this plugin on the medInria-plugins master branch :
 
-  `git rebase medInria-plugins/master`
+  `git rebase plugins/master`
 
 5. Now the bit of magic, rebase your plugin onto the medInria master :
 
