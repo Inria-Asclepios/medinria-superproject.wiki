@@ -11,7 +11,7 @@
 
 ### Mac
 
-* XCode 4
+* XCode 4+
 * CMake 2.8.12 especially for Mavericks
 * Qt 4 (Qt 5 is currently unsupported)
 
