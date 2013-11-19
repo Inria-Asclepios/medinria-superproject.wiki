@@ -8,6 +8,7 @@
 * gitbash (same, add to path manually if necessary)
 * Subversion (same, add to path manually if necessary)
 * Qt 4 (Qt 5 is currently unsupported)
+* Boost (http://www.boost.org/users/download/). Unpack, and run bootstrap.bat, then run b2.exe 
 
 ### Mac
 
