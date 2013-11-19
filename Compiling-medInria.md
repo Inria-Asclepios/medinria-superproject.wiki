@@ -15,6 +15,9 @@
 * CMake 2.8.12 especially for Mavericks
 * Qt 4 (Qt 5 is currently unsupported)
 * on Mavericks, you currently need to replace the ITK directory of the superbuild with the ITK Git.
+* on Mavericks you also need to patch VTK with the following one:
+[vtk-58.patch](https://gist.github.com/ocommowi/7545348) by running the following command at the top of the VTK source directory:
+`patch -p0 < path/to/vtk-58.patch`
 
 ### Linux
 
