@@ -10,6 +10,18 @@
 * Qt 4 (Qt 5 is currently unsupported)
 * Boost (http://www.boost.org/users/download/). Unpack, and run bootstrap.bat, then run b2.exe 
 
+If you want a 64bit compilation, you will need to compile Qt since there is no installer for Qt4-64bit. You will need 64bit version of OpenSSL as well. Just follow this instructons :
+
+* Set up the 64 bit environment for Visual Studio by executing: 
+`Path_to_visual_studio_2010\VC\bin\amd64\vcvars64.bat`
+* Get and install Win64 openSSL from here : http://slproweb.com/products/Win32OpenSSL.html 
+* Get qt-everywhere-opensource-src from here http://download.qt-project.org/official_releases/qt/4.8
+* Go to the source directory of Qt using the Visual studio Win64 command prompt and configure it with the win64 version of openSSL  : 
+``` configure -plugin-sql-sqlite -no-qt3support -nomake examples -nomake demos 
+```  ```-openssl -I path_to_OpenSSL-Win64\include -L path_to_OpenSSL-Win64 ```
+* Compile and install Qt (very long, it will take a couple of hours) : 
+`nmake INSTALL`
+
 ### Mac
 
 * XCode 4+
