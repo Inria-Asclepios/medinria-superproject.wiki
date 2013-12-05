@@ -2,7 +2,7 @@ In the Visual studio menu, go to  : 'Tools/Macros/Macros IDE ...' or press 'Alt 
 Then comment all the contents of the CMake macros you will find in it.
 
 
-Install the [VSCommand addin](http://vscommands.squaredinfinity.com/) stackoverflow
+Install the [VSCommand addin](http://vscommands.squaredinfinity.com/) for Visual Studio
 
 And that's all, only one popup!
 
