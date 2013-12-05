@@ -6,4 +6,4 @@ Install the [VSCOmmand addin for Visual Studio](http://vscommands.squaredinfinit
 
 And that's all, only one popup!
 
-see more details [here](http://stackoverflow.com/questions/8018459/how-can-i-disable-cmakes-visual-studio-macro-which-prompts-the-user-to-reload-t)
+More details on [stackoverflow](http://stackoverflow.com/questions/8018459/how-can-i-disable-cmakes-visual-studio-macro-which-prompts-the-user-to-reload-t)
