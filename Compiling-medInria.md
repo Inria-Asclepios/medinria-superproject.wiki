@@ -44,7 +44,7 @@ On Deb based distributions (Debian, Ubuntu, Mint...) :
 
 On RPM based distributions (Fedora, Red-Hat, OpenSUSE...) :
 
-`yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel boost-devel`
+`yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel boost-devel qtwebkit-devel`
 
 These need to be run as the root user, or using sudo.
 
