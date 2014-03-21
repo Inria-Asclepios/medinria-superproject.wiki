@@ -27,9 +27,6 @@ If you want a 64bit compilation, you will need to compile Qt since there is no i
 * XCode 4+
 * CMake 2.8.12 especially for Mavericks
 * Qt 4 (Qt 5 is currently unsupported)
-* on Mavericks: you need XCode 5+, you need to replace the ITK directory of the superbuild with the ITK Git and you also need to patch VTK with the following one:
-[vtk-58.patch](https://gist.github.com/ocommowi/7545348) by running the following command at the top of the VTK source directory:
-`patch -p0 < path/to/vtk-58.patch`
 
 ### Linux
 
