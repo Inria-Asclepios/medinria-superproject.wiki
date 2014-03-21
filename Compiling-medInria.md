@@ -40,11 +40,11 @@ You'll need to install the appropriate packages that provide the following softw
 
 On Deb based distributions (Debian, Ubuntu, Mint...) :
 
-`aptitude install gcc g++ git subversion cmake qt4-dev-tools libxt-dev libzip-dev`
+`aptitude install gcc g++ git subversion cmake qt4-dev-tools libxt-dev libzip-dev boost-dev`
 
 On RPM based distributions (Fedora, Red-Hat, OpenSUSE...) :
 
-`yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel`
+`yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel boost-devel`
 
 These need to be run as the root user, or using sudo.
 
