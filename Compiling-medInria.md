@@ -27,7 +27,7 @@ If you want a 64bit compilation, you will need to compile Qt since there is no i
 * XCode 4+
 * CMake 2.8.12 especially for Mavericks
 * Qt 4 (Qt 5 is currently unsupported)
-* Boost
+* Boost via brew
 
 ### Linux
 
