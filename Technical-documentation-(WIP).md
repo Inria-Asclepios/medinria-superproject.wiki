@@ -24,8 +24,7 @@ see the [application architecture](#application architecture) section for more d
 contains a bunch of plugins embedded by default in the public version of medInria.
 
 # application architecture<a name="application architecture"></a>
-
-
+[[shem_med.png]]
 
 # plugins<a name="plugins"></a>
 # views
