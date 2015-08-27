@@ -1,4 +1,4 @@
-# general architecture
+# General architecture
 
 you will find the folowwing folder in the medInria sources.
 ```
@@ -23,7 +23,7 @@ see the [application architecture](#application architecture) section for more d
 * `src-plugins`
 contains a bunch of plugins embedded by default in the public version of medInria.
 
-# application architecture<a name="application architecture"></a>
+# Application architecture<a name="application architecture"></a>
 [[shem_med.png]]
 
 * `medMainWindow`
@@ -110,9 +110,9 @@ After that, whenever you want to get an instance of `medFooArea` in the applicat
 
 The list of all the type knowns by the factory is accessible via `QStringList medAbstractAreaPluginFactory::keys()`
 
-# views
-## interactors
-## navigators
-# parameters
-# data
-# process<a name="process"></a>
+# Views
+### Interactors
+### Navigators
+# Parameters
+# Data
+# Process<a name="process"></a>
