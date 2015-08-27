@@ -40,7 +40,7 @@ Eexample let's say that we want to add the concept of [`medAbstractArea`](#medAb
 
 In addition `medAbstractArea` class, we have a class for the plugin itself `medAbstractAreaPlugin` that will have a concrete implementation for each plugin that specialize medAbstractArea. 
 There is also tow other classes `medAbstractAreaPluginManager` that will have the role to load the plugin at the start-up of the application and `medAbstractAreaPluginFactory` that will have the role to return a `medAbstractArea*` of a concrete implementation defined in a plugin. The implementation is classically choosen from one (or many) identifier (a `QString`)
-The layer also give utility function to access the plugin manager and launch the initialization and to access the factory  those function are keep in namespaces. For example to access the `medAbstractAreaPluginFactory`: 
+The layer also give utility function to access the plugin manager and launch the initialization and to access the factory. Those function are keep in namespaces. For example to access the `medAbstractAreaPluginFactory`: 
 ```c++
 medGuiLayer::area::pluginFactory()
 ```
