@@ -103,9 +103,9 @@ void medApplication::initialize()
 }
 ```
 
-After that, whenever you want to get an instance of medFooArea in the application you can use the factory:
+After that, whenever you want to get an instance of `medFooArea` in the application you can use the factory:
 ```c++
-medAbstractArea *fooArea = medGuiLayer::area::pluginFactory().create("medFooArea");
+    medAbstractArea* fooArea = medGuiLayer::area::pluginFactory().create("medFooArea");
 ```
 
 The list of all the type knowns by the factory is accessible via `QStringList medAbstractAreaPluginFactory::keys()`
