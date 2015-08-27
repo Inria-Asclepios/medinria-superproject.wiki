@@ -1,6 +1,6 @@
 # General architecture
 
-you will find the folowwing folder in the medInria sources.
+you will find the following folder in the medInria sources.
 ```
 ├── app
 ├── cmake
