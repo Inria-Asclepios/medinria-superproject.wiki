@@ -31,7 +31,7 @@ contains a bunch of plugins embedded by default in the public version of medInri
 * `medAbstractWorkspace`
 * `medStatusBar`
 
-# plugins<a name="plugins"></a>
+# Plugins<a name="plugins"></a>
 
 Each abstraction of concept that we want dynamically loadable in medInria are provided via a "layer" which regroup all the concept of a generic theme. For example the layer [`medProcessLayer`](#process) regroup all the different kind of process used in medInria (medAbstractSubtractImagesProcess, medAbstractErosionProcess, etc.)
 Those layers are accessible via a lib (for example `medCore`) in a dedecated folder located in src.
