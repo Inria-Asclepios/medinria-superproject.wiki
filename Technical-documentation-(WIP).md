@@ -111,8 +111,8 @@ After that, whenever you want to get an instance of `medFooArea` in the applicat
 The list of all the type knowns by the factory is accessible via `QStringList medAbstractAreaPluginFactory::keys()`
 
 # views
-# interactors
-# navigators
-# data
+## interactors
+## navigators
 # parameters
+# data
 # process<a name="process"></a>
