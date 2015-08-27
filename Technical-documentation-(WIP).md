@@ -62,7 +62,53 @@ src
 │   │   ├── medGuiLayer.h
 ```
 
-The utility function of the layer are in the `medGuiLayer` files and the `medAbstractAreaPluginManager` `medAbstractAreaPluginFactory` classes are defined in the `medAbstractAreaPlugin` files
+The utility function of the layer are in the `medGuiLayer` files and the `medAbstractAreaPluginManager` `medAbstractAreaPluginFactory` classes are defined in the `medAbstractAreaPlugin` files.
+
+
+Now let's say that we want to make a plugin to provide a new `medFooArea` derived from `medAbstractArea`.
+It just need a class for `medFooArea` and a class for `medFooAreaPlugin` which inherits from `medAbstractAreaPlugin`. This class will have to implement the initialize method which basically just record the `medFooArea` type to the `medAbstractAreaPluginFactory`. In other words it will add an entry to a map of the factory where a function pointer that return an instance of `medFooArea` is associated to an identifier.
+
+ex:
+```c++
+void medFooAreaPlugin::initialize(void)
+{
+    medGuiLayer::area::pluginFactory().record("medFooArea",
+                                              medFooAreaCreator);
+}
+```
+Here is what the plugin will look likes on the file system:
+
+```
+medFooArea
+├── CMakeLists.txt
+├── medFooArea.cpp
+├── medFooArea.h
+├── medFooAreaPlugin.cpp
+├── medFooAreaPlugin.h
+└── medFooAreaPlugin.json
+```
+The json plugin is used by qt during the loading of the plugin. It contains some information on the plugin like its name, a version number, a list of dependences etc.
+
+The last step is to used the plugin in the application. To do it, it first need to load and initialise the plugins of all the different layer. This is made at the start-up of the application in `void medApplication::initialize()`: 
+
+```c++
+void medApplication::initialize()
+{
+
+   [...]
+
+    // gui layer:
+    medGuiLayer::area::pluginManager().setVerboseLoading(true);
+    medGuiLayer::area::pluginManager().initialize(pathToThePluginLocation);
+}
+```
+
+After that, whenever you want to get an instance of medFooArea in the application you can use the factory:
+```c++
+medGuiLayer::area::pluginFactory().create("medFooArea");
+```
+
+The list of all the type knowns by the factory is accessible via `QStringList medAbstractAreaPluginFactory::keys()`
 
 # views
 # interactors
