@@ -87,9 +87,9 @@ medFooArea
 ├── medFooAreaPlugin.h
 └── medFooAreaPlugin.json
 ```
-The json plugin is used by qt during the loading of the plugin. It contains some information on the plugin like its name, a version number, a list of dependences etc.
+The `json` file is used by `Qt` during the loading of the plugin. It contains some information on the plugin like its name, a version number, a list of dependences etc.
 
-The last step is to used the plugin in the application. To do it, it first need to load and initialise the plugins of all the different layer. This is made at the start-up of the application in `void medApplication::initialize()`: 
+The last step is to used the plugin in the application. To do it, it first need to load and initialise the plugins of all the needed layers. This is made at the start-up of the application in `void medApplication::initialize()`: 
 
 ```c++
 void medApplication::initialize()
@@ -98,7 +98,7 @@ void medApplication::initialize()
    [...]
 
     // gui layer:
-    medGuiLayer::area::pluginManager().setVerboseLoading(true);
+    // medGuiLayer::area::pluginManager().setVerboseLoading(true);
     medGuiLayer::area::pluginManager().initialize(pathToThePluginLocation);
 }
 ```
