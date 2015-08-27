@@ -18,7 +18,7 @@ Other class used in both plugins and the application, but not loaded dynamically
 
 * `app`
 contains the `main` function and the creation of the main widget composing the application. 
-It link and use the header of the libraries inside `src`.
+It is linked and use the header of the libraries inside `src`.
 see the [application architecture](#application architecture) section for more details
 
 * `src-plugins`
