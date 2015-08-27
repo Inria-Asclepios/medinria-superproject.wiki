@@ -14,7 +14,7 @@ you will find the folowwing folder in the medInria sources.
 contains a bunch of libraries providing all what is needed by both plugins and application.
 This includes various abstractions used throughout the application (ie: views, process, data, etc.). These abstraction are grouped in "layers" (ie: `medProcessLayer`, `medGuiLayer` etc.). several layers can be found in one library if there is dependences between them. Implementations of those abstraction can be accessed dynamically via a dedicated factory and comes from a plugin or directly by the application. 
 See the [plugins](#plugins) section for more details.
-Other class used in both plugins and the application, but loaded dynamically are also present, it is the case for all class deriving from `medAbstractParameter` for example.
+Other class used in both plugins and the application, but not loaded dynamically are also present, it is the case for all class deriving from [`medAbstractParameter`](#parameter) for example.
 
 * `app`
 contains the `main` function and the creation of the main widget composing the application. 
@@ -114,6 +114,6 @@ The list of all the type knowns by the factory is accessible via `QStringList me
 # Views
 ### Interactors
 ### Navigators
-# Parameters
+# Parameters<a name="parameter"></a>
 # Data
 # Process<a name="process"></a>
