@@ -137,13 +137,13 @@ public:
 ``` 
 
 There is three level of view:
-*`medAbstractView`
+* `medAbstractView`
 It is the base class for any view. Extend `medAbstractView` if you want view type that allow you to display one data at a time
 
-*`medAbstractLayerView`
+* `medAbstractLayerView`
 Provide the management of a stack of layer. Extend this class if you need to display several data in the view.
 
-*`medAbstractImageView`
+* `medAbstractImageView`
 Provied the management a camera. Extend this class if you need to display your data in a three dimensional space. 
 
 ### Interactors
