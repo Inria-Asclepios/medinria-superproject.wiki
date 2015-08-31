@@ -37,7 +37,7 @@ contains a bunch of plugins embedded by default in the public version of medInri
 Each abstraction of concept that we want dynamically loadable in medInria are provided via a "layer" which regroup all the concept of a generic theme. For example the layer [`medProcessLayer`](#process) regroup all the different kind of process used in medInria (medAbstractSubtractImagesProcess, medAbstractErosionProcess, etc.)
 Those layers are accessible via a lib (for example `medCore`) in a dedecated folder located in src.
 
-Eexample let's say that we want to add the concept of [`medAbstractArea`](#medAbstractArea). It's a GUI element, so it will be provided by the `medGui` layer in the `medCore` library
+For example let's say that we want to add the concept of [`medAbstractArea`](#medAbstractArea). It's a GUI element, so it will be provided by the `medGui` layer in the `medCore` library
 
 In addition `medAbstractArea` class, we have a class for the plugin itself `medAbstractAreaPlugin` that will have a concrete implementation for each plugin that specialize medAbstractArea. 
 There is also tow other classes `medAbstractAreaPluginManager` that will have the role to load the plugin at the start-up of the application and `medAbstractAreaPluginFactory` that will have the role to return a `medAbstractArea*` of a concrete implementation defined in a plugin. The implementation is classically choosen from one (or many) identifier (a `QString`)
@@ -109,11 +109,53 @@ After that, whenever you want to get an instance of `medFooArea` in the applicat
     medAbstractArea* fooArea = medGuiLayer::area::pluginFactory().create("medFooArea");
 ```
 
-The list of all the type knowns by the factory is accessible via `QStringList medAbstractAreaPluginFactory::keys()`
+The list of all the type knowns by the factory is accessible via 
+```QStringList medAbstractAreaPluginFactory::keys()```
 
 # Views
+
+In medInria views are used to display on a widget one or several data. It provide the widget where the data are display as well as toolbar, toolboxes, etc, used to interact with the view.
+
+Those interaction are done via object called interactor and navigators. They can be added dynamically in plugins.
+
+Interactors handle all the interaction with one data in the view ie: changing the window-level of an image, change the color of a surface, etc.
+Navigators handle interaction general to the view. This is mainly anything that may concern the camera. Panning, zoom, etc.
+
+To let the interactors and navigators modify the state of the view from a plugin, the view provide a pointer to a `medViewBackend` which is an empty class that can be extended to encapsulate the object requisite to manipulate the view.
+
+Example:
+```c++
+class MEDVTKINRIA_EXPORT medVtkViewBackend : public medViewBackend
+{
+public:
+    medVtkViewBackend(vtkImageView2D * view2D_, vtkImageView3D * view3D_, vtkRenderWindow * renWin_);
+
+    vtkImageView2D * view2D;
+    vtkImageView3D * view3D;
+    vtkRenderWindow * renWin;
+};
+``` 
+
+There is three level of view:
+*`medAbstractView`
+It is the base class for any view. Extend `medAbstractView` if you want view type that allow you to display one data at a time
+
+*`medAbstractLayerView`
+Provide the management of a stack of layer. Extend this class if you need to display several data in the view.
+
+*`medAbstractImageView`
+Provied the management a camera. Extend this class if you need to display your data in a three dimensional space. 
+
 ### Interactors
+
+Interactors are used to change the way one particular data is displayed. For example in a view containing a grayscale image the interactor will allow you to change the window-level, the opacity, etc. It also construct the widgets used to drive those interactions.
+
+Each data dropped in a view have at least one interactors called `primary intercator`. There is also `extra intercators` which can ba added via plugins. The primary interactor have to 
+
+The interactor is the object which  
+
 ### Navigators
+
 # Parameters<a name="parameter"></a>
 # Data
 # Process<a name="process"></a>
