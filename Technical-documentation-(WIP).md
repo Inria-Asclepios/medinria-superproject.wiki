@@ -143,7 +143,7 @@ It is the base class for any view. Extend `medAbstractView` if you want view typ
 Provide the management of a stack of layer. Extend this class if you need to display several data in the view.
 
 * `medAbstractImageView`
-Provied the management a camera. Extend this class if you need to display your data in a three dimensional space. 
+Provide the management a camera. Extend this class if you need to display your data in a three dimensional space. 
 
 Each of this level have this corresponding navigators and interactors (`medAbstractLayerViewInteractor`, `medAbstractImageViewInteractor`, etc.)
 
