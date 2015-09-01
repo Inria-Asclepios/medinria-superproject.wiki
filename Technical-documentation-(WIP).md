@@ -116,10 +116,10 @@ The list of all the type knowns by the factory is accessible via
 
 In medInria views are used to display on a widget one or several data. It provide the widget where the data are display as well as toolbar, toolboxes, etc, used to interact with the view.
 
-Those interaction are done via object called interactor and navigators. They can be added dynamically in plugins.
+Those interaction are done via object called interactors and navigators. They can be added dynamically in plugins.
 
 Interactors handle all the interaction with one data in the view ie: changing the window-level of an image, change the color of a surface, etc.
-Navigators handle interaction general to the view. This is mainly anything that may concern the camera. Panning, zoom, etc.
+Navigators handle interaction with only the view. This is mainly anything that may concern the camera. Panning, zoom, etc.
 
 To let the interactors and navigators modify the state of the view from a plugin, the view provide a pointer to a `medViewBackend` which is an empty class that can be extended to encapsulate the object requisite to manipulate the view.
 
@@ -146,15 +146,17 @@ Provide the management of a stack of layer. Extend this class if you need to dis
 * `medAbstractImageView`
 Provied the management a camera. Extend this class if you need to display your data in a three dimensional space. 
 
+Each of this level have this corresponding navigators and interactors (`medAbstractLayerViewInteractor`, `medAbstractImageViewInteractor`, etc.)
+
 ### Interactors
 
 Interactors are used to change the way one particular data is displayed. For example in a view containing a grayscale image the interactor will allow you to change the window-level, the opacity, etc. It also construct the widgets used to drive those interactions.
 
-Each data dropped in a view have at least one interactors called `primary intercator`. There is also `extra intercators` which can ba added via plugins. The primary interactor have to 
-
-The interactor is the object which  
+Each data dropped in a view have at least one interactors called `primary intercator`. It has to inherit from `medAbstractLayerViewInteractors` if the base class of the view `medAbstractLayerView`,  `medAbstractImageViewInteractors` for `medAbstractImageView` etc. In addition a data can also have other interactors called `extra interactors`, they can inherits just from medAbstractInetractors. the purpose of this is to allow someone to add new way to interact with one particular type of data in a new plugin.
 
 ### Navigators
+
+Navigators works almost like interactors except that there only one primary navigators for each view plus optional extra navigators.
 
 # Parameters<a name="parameter"></a>
 # Data
