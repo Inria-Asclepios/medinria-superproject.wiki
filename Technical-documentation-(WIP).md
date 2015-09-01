@@ -1,6 +1,6 @@
 # General architecture
 
-you will find the following folder in the medInria sources.
+You will find the following folder in the medInria sources.
 ```
 ├── app
 ├── cmake
@@ -12,7 +12,7 @@ you will find the following folder in the medInria sources.
 
 * `src`
 contains a bunch of libraries providing all what is needed by both plugins and application.
-This includes various abstractions used throughout the application (ie: views, process, data, etc.). These abstraction are grouped in "layers" (ie: `medProcessLayer`, `medGuiLayer` etc.). several layers can be found in one library if there is dependences between them. Implementations of those abstraction can be accessed dynamically via a dedicated factory and comes from a plugin or directly by the application. 
+This includes various abstractions used throughout the application (ie: views, process, data, etc.). These abstraction are grouped in "layers" (ie: `medProcessLayer`, `medGuiLayer` etc.). Several layers can be found in one library if there is dependences between them. Implementations of those abstraction can be accessed dynamically via a dedicated factory and comes from a plugin or directly defined in the application. 
 See the [plugins](#plugins) section for more details.
 Other class used in both plugins and the application, but not loaded dynamically are also present. It is the case for all class deriving from [`medAbstractParameter`](#parameter) for example.
 
@@ -34,14 +34,14 @@ contains a bunch of plugins embedded by default in the public version of medInri
 
 # Plugins<a name="plugins"></a>
 
-Each abstraction of concept that we want dynamically loadable in medInria are provided via a "layer" which regroup all the concept of a generic theme. For example the layer [`medProcessLayer`](#process) regroup all the different kind of process used in medInria (medAbstractSubtractImagesProcess, medAbstractErosionProcess, etc.)
+Each abstraction of concept that we want to be dynamically loadable in medInria are provided via "layers" which regroup all the concept of a generic theme. For example the layer [`medProcessLayer`](#process) regroup all the different kind of process used in medInria (`medAbstractSubtractImagesProcess`, `medAbstractErosionProcess`, etc.)
 Those layers are accessible via a lib (for example `medCore`) in a dedecated folder located in src.
 
-For example let's say that we want to add the concept of [`medAbstractArea`](#medAbstractArea). It's a GUI element, so it will be provided by the `medGui` layer in the `medCore` library
+For example, let's say that we want to add the concept of [`medAbstractArea`](#medAbstractArea). It's a GUI element, so it will be provided by the `medGui` layer in the `medCore` library
 
-In addition `medAbstractArea` class, we have a class for the plugin itself `medAbstractAreaPlugin` that will have a concrete implementation for each plugin that specialize medAbstractArea. 
-There is also tow other classes `medAbstractAreaPluginManager` that will have the role to load the plugin at the start-up of the application and `medAbstractAreaPluginFactory` that will have the role to return a `medAbstractArea*` of a concrete implementation defined in a plugin. The implementation is classically choosen from one (or many) identifier (a `QString`)
-The layer also give utility function to access the plugin manager and launch the initialization and to access the factory. Those function are keep in namespaces. For example to access the `medAbstractAreaPluginFactory`: 
+In addition of the `medAbstractArea` class, we have a class for the plugin itself `medAbstractAreaPlugin` that will have a concrete implementation for each plugin that specialize medAbstractArea. 
+There is also tow other classes `medAbstractAreaPluginManager` that will have the role of loading the plugin at the start-up of the application and `medAbstractAreaPluginFactory` that will have the role of returning a `medAbstractArea*` of a concrete implementation defined in a plugin. The implementation is classically chosen from one (or many) identifier (a `QString`).
+The layer also give utility functions to access the plugin manager, launch the initialization and access the factory. Those function are keep in namespaces. For example to access the `medAbstractAreaPluginFactory`: 
 ```c++
 medGuiLayer::area::pluginFactory()
 ```
@@ -65,9 +65,8 @@ src
 
 The utility function of the layer are in the `medGuiLayer` files and the `medAbstractAreaPluginManager` `medAbstractAreaPluginFactory` classes are defined in the `medAbstractAreaPlugin` files.
 
-
-Now let's say that we want to make a plugin to provide a new `medFooArea` derived from `medAbstractArea`.
-It just need a class for `medFooArea` and a class for `medFooAreaPlugin` which inherits from `medAbstractAreaPlugin`. This class will have to implement the initialize method which basically just record the `medFooArea` type to the `medAbstractAreaPluginFactory`. In other words it will add an entry to a map of the factory where a function pointer that return an instance of `medFooArea` is associated to an identifier.
+Now let's say that we want to make a plugin to provide a new class `medFooArea` derived from `medAbstractArea`.
+It just need a class for `medFooArea` and a class for `medFooAreaPlugin` which inherits from `medAbstractAreaPlugin`. This class will have to implement the initialize method which record the `medFooArea` type to the `medAbstractAreaPluginFactory`. In other words it will add an entry to a map of the factory where a function pointer that return an instance of `medFooArea` is associated to an identifier.
 
 ex:
 ```c++
@@ -90,7 +89,7 @@ medFooArea
 ```
 The `json` file is used by `Qt` during the loading of the plugin. It contains some information on the plugin like its name, a version number, a list of dependences etc.
 
-The last step is to used the plugin in the application. To do it, it first need to load and initialise the plugins of all the needed layers. This is made at the start-up of the application in `void medApplication::initialize()`: 
+The last step is to used the plugin in the application. To do it, it first need to load and initialize the plugins of all the needed layers. This is made at the start-up of the application in `void medApplication::initialize()`: 
 
 ```c++
 void medApplication::initialize()
@@ -114,11 +113,11 @@ The list of all the type knowns by the factory is accessible via
 
 # Views
 
-In medInria views are used to display on a widget one or several data. It provide the widget where the data are display as well as toolbar, toolboxes, etc, used to interact with the view.
+In medInria views are used to display on a widget one or several data. It provide the widget where the data are displayed as well as toolbar, toolboxes, etc, used to interact with the view.
 
 Those interaction are done via object called interactors and navigators. They can be added dynamically in plugins.
 
-Interactors handle all the interaction with one data in the view ie: changing the window-level of an image, change the color of a surface, etc.
+Interactors handle all the interaction with one data in the view ie: changing the window-level of an image, change the colour of a surface, etc.
 Navigators handle interaction with only the view. This is mainly anything that may concern the camera. Panning, zoom, etc.
 
 To let the interactors and navigators modify the state of the view from a plugin, the view provide a pointer to a `medViewBackend` which is an empty class that can be extended to encapsulate the object requisite to manipulate the view.
