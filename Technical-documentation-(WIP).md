@@ -163,7 +163,7 @@ The purpose of concept of parameter in medInria is to encapsulate a value of a p
 
 Eeach one of this parameter is identified by a name (`QString`) all the parameter having the same name inside a `medParameterPool` are synchronized between them.
 
-Here a list (non exhaustive) of parameter you can find in medInria:
+Here is a list (non exhaustive) of parameters that you can find in medInria:
 
 - `medBoolParameter`
 - `medIntParameter`
@@ -174,9 +174,9 @@ Here a list (non exhaustive) of parameter you can find in medInria:
 - `medTriggerParameter`
 - `medCompositeParameter`
 
-`medTriggerParameter` doesn't encapsulate any value, it just emit a `triggerd` signals if a button is clicked for example.
+`medTriggerParameter` doesn't encapsulate any value, it just emit a `triggerd` signals, if a button is clicked for example.
 
-`medCompositeParameter` a list of values via a list of `QVariant`. the idea is to `trigger` the update of all those values at the same time when one of them is changing. This is done for performance purpose.
+`medCompositeParameter` encapsulate a list of values via a `QMap<QString, QVariant>`. The keys of the QMap is play the role of identifier for each QVariant. The idea is to `trigger` the update of all those values at the same time when one of them is changing. This is done for performance purpose (example: if the window-level of an image change we want to update at the same time the window and the level, if the position of the camera change we want to update it in three axes at the same time, etc.).
 
 # Data
 # Process<a name="process"></a>
