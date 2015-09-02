@@ -158,5 +158,25 @@ Each data dropped in a view have at least one interactors called `primary interc
 Navigators works almost like interactors except that there only one primary navigators for one view, plus optional extra navigators.
 
 # Parameters<a name="parameter"></a>
+
+The purpose of concept of parameter in medInria is to encapsulate a value of a particular type, provide widgets to modify this value and offer a mean to keep several parameter representing the same thing (ie: the opacity of an image, a LUT used to visualized a mesh, etc.) synchronized between them.
+
+Eeach one of this parameter is identified by a name (`QString`) all the parameter having the same name inside a `medParameterPool` are synchronized between them.
+
+Here a list (non exhaustive) of parameter you can find in medInria:
+
+- `medBoolParameter`
+- `medIntParameter`
+- `medDoubleParameter`
+- `medStringListParameter`
+- `medVector2DParamter`
+- `medVector3DParamter`
+- `medTriggerParameter`
+- `medCompositeParameter`
+
+`medTriggerParameter` doesn't encapsulate any value, it just emit a `triggerd` signals if a button is clicked for example.
+
+`medCompositeParameter` a list of values via a list of `QVariant`. the idea is to `trigger` the update of all those values at the same time when one of them is changing. This is done for performance purpose.
+
 # Data
 # Process<a name="process"></a>
