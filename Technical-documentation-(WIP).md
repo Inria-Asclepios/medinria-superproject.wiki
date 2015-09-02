@@ -176,7 +176,7 @@ Here is a list (non exhaustive) of parameters that you can find in medInria:
 
 `medTriggerParameter` doesn't encapsulate any value, it just emit a `triggerd` signals, if a button is clicked for example.
 
-`medCompositeParameter` encapsulate a list of values via a `QMap<QString, QVariant>`. The keys of the QMap is play the role of identifier for each QVariant. The idea is to `trigger` the update of all those values at the same time when one of them is changing. This is done for performance purpose (example: if the window-level of an image change we want to update at the same time the window and the level, if the position of the camera change we want to update it in three axes at the same time, etc.).
+`medCompositeParameter` encapsulate a list of values via a `QMap<QString, QVariant>`. The keys of the `QMap` is play the role of identifier for each `QVariant`. The idea is to `trigger` the update of all those values at the same time when one of them is changing. This is done for performance purpose (example: if the window-level of an image change we want to update at the same time the window and the level, if the position of the camera change we want to update it in three axes at the same time, etc.).
 
 # Data
 # Process<a name="process"></a>
