@@ -46,7 +46,13 @@ l.5 ```[ -h /usr/bin/medInria ]  && rm -f /usr/bin/medInria```
 * l.38 ```configure_file(${CURRENT_SRC_DIR}/medInria.sh.in medInria.sh @ONLY)```
 * l.46 ```set(MEDINRIA_BIN "\${MEDINRIA_DIR}/bin/medInria.app/Contents/MacOS/medInria")```
 * l.48 ```set(MEDINRIA_BIN "\${MEDINRIA_DIR}/bin/medInria")```
+* l.53 ```configure_file(${CURRENT_SRC_DIR}/medInria.sh.in ${CURRENT_BIN_DIR}/medInria_launcher.sh @ONLY)```
+* l.54 ```install(PROGRAMS ${CURRENT_BIN_DIR}/medInria_launcher.sh```
 
-
-
-
+### packaging/windows/WindowsPackaging.cmake
+* l.46 ```set(CPACK_CREATE_DESKTOP_LINKS "medInria")```
+* l.49 ```set(CPACK_NSIS_INSTALLED_ICON_NAME bin\\\\medInria.exe)```
+* l.55 ```set(CPACK_PACKAGE_EXECUTABLES "medInria" "medInria")```
+* l.58 ```set(CPACK_NSIS_MENU_LINKS "http://med.inria.fr/" "Homepage for medInria")```
+* l.61 ```set(CPACK_NSIS_MUI_FINISHPAGE_RUN "medInria.exe")```
+* l.79 ```set(APP "\${CMAKE_INSTALL_PREFIX}/bin/medInria.exe")```
