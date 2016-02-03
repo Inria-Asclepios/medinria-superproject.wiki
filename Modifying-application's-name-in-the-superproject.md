@@ -1,3 +1,6 @@
+Here is a tuto to help you renaming an application based on medInria.
+In the following lines, the main idea is to replace **medInria** by the name of your application.
+
 ### CMakeLists.txt
 Changing version is very easy:
 ```set(${PROJECT_NAME}_VERSION_MAJOR 2 CACHE STRING ```
