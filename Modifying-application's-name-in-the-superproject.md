@@ -13,9 +13,9 @@ You might want to change *LICENSE.txt* as well.
 l.16 ```set(CPACK_PACKAGE_NAME medinria)```
 
 You might also want to change (from l.21): 
-```set(CPACK_PACKAGE_DESCRIPTION ... ```
-```set(CPACK_PACKAGE_VENDOR  http://med.inria.fr/)```
-```set(CPACK_PACKAGE_CONTACT "medInria Team <medinria-userfeedback@inria.fr>")```
+* ```set(CPACK_PACKAGE_DESCRIPTION ... ```
+* ```set(CPACK_PACKAGE_VENDOR  http://med.inria.fr/)```
+* ```set(CPACK_PACKAGE_CONTACT "medInria Team <medinria-userfeedback@inria.fr>")```
 
 ### apple/ApplePackScript.cmake.in
 l.1 ```execute_process(COMMAND rm -f @PROJECT_BINARY_DIR@/medInria-@@PROJECT_NAME@_VERSION@.dmg)```
