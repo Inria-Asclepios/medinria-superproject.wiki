@@ -85,6 +85,8 @@ It will take a while. When it's done, you can run it using :
 Linux & Mac : `./medInria.sh`  
 Windows : `medInria.bat RelWithDebInfo` or to open in Visual Studio : `medInria-dev.bat`
 
+
+
 NB: if you already have your own VTK5.10, be sure it's compiled:
  - with ```VTK_USE_QT``` set to ```ON```
  - (on Linux, with ```CMAKE_CXX_FLAGS``` and ```CMAKE_C_FLAGS``` set to ```-fPIC```)
