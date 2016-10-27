@@ -49,7 +49,7 @@ On RPM based distributions (Fedora, Red-Hat, OpenSUSE...) :
 
 These need to be run as the root user, or using sudo.
 
-Make sure your version of cmake is 2.8.10 or higher :
+Make sure your version of cmake is 3.0 or higher :
 
 `cmake --version`
 
