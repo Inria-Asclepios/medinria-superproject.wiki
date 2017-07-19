@@ -17,8 +17,8 @@ If you want a 64bit compilation, you will need to compile Qt since there is no i
 * Get and install Win64 openSSL from here : http://slproweb.com/products/Win32OpenSSL.html 
 * Get qt-everywhere-opensource-src from here http://download.qt-project.org/official_releases/qt/4.8
 * Go to the source directory of Qt using the Visual studio Win64 command prompt and configure it with the win64 version of openSSL  : 
-``` configure -plugin-sql-sqlite -no-qt3support -nomake examples -nomake demos 
-```  ```-openssl -I path_to_OpenSSL-Win64\include -L path_to_OpenSSL-Win64 ```
+``` configure -plugin-sql-sqlite -no-qt3support -nomake examples -nomake demos ```  
+```-openssl -I path_to_OpenSSL-Win64\include -L path_to_OpenSSL-Win64 ```
 * Compile and install Qt (very long, it will take a couple of hours) : 
 `nmake INSTALL`
 
