@@ -22,4 +22,6 @@ Then follow this: http://doc.qt.io/qt-4.8/install-mac.html
 - if  after ```./configure```, you encounter 
 > -bash: ./configure: /bin/sh^M: bad interpreter: No such file or directory
 
-open *configure* with vi, then press Esc and type ```:set fileformat=unix```, save with ```:x!```.
+   open *configure* with vi, then press Esc and type ```:set fileformat=unix```, save with ```:x!```.
+- After creating *.profile* in your home directory, restart your computer
+- Check that qt is well installed: ```qmake --version```
