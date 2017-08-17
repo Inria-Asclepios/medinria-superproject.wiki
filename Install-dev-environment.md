@@ -17,7 +17,7 @@ Download the tar.gz package from here: https://download.qt.io/official_releases/
 Then follow this: http://doc.qt.io/qt-4.8/install-mac.html
 
 #### Notes:
-- if you use macOS Sierra, run ```./configure -no-phonon```
+- if you use macOS Sierra, run ```./configure -no-phonon```: https://github.com/jcfr/qt-easy-build/issues/27
 - Apply this patch for El Capitan and more recent macOS versions: https://github.com/Homebrew/formula-patches/blob/master/qt/el-capitan.patch
 - if  after ```./configure```, you encounter 
 > -bash: ./configure: /bin/sh^M: bad interpreter: No such file or directory
