@@ -5,5 +5,19 @@ In the meantime download CMake.
 
 Create a ssh key: https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/
 
+And add it to your Github account.
+
 Install Homebrew using this website: https://brew.sh
+
 Then in the Terminal: ```brew install boost```
+
+## To install Qt 4.8.7
+Download the tar.gz package from here: https://download.qt.io/official_releases/qt/4.8/4.8.7/
+
+Then follow this: http://doc.qt.io/qt-4.8/install-mac.html
+
+#### Notes:
+if  after ```./configure```, you encounter 
+> -bash: ./configure: /bin/sh^M: bad interpreter: No such file or directory
+
+open *configure* with vi, then press Esc and type ```:set fileformat=unix```, save with ```:x!```.
