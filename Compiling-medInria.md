@@ -1,6 +1,6 @@
-## Pre-requisites
+# Pre-requisites
 
-### Windows
+## Windows
 
 * Visual Studio Professional 2010 (2008 should work, 2012 is unsupported at the moment)
 * DirectX SDK (http://www.microsoft.com/en-us/download/details.aspx?id=6812)
@@ -22,14 +22,14 @@ If you want a 64bit compilation, you will need to compile Qt since there is no i
 * Compile and install Qt (very long, it will take a couple of hours) : 
 `nmake INSTALL`
 
-### Mac
+## Mac
 
 * XCode 4+
 * CMake 2.8.12 especially for Mavericks
 * Qt 4 (Qt 5 is currently unsupported)
 * Boost via brew
 
-### Linux
+## Linux
 
 You'll need to install the appropriate packages that provide the following software :
 
@@ -55,7 +55,7 @@ Make sure your version of cmake is 3.0 or higher :
 
 If not, you will need to install the latest version from <http://www.cmake.org/cmake/resources/software.html>
 
-## Compiling medInria in 5 steps
+# Compiling medInria in 5 steps
 
 1. Get the superproject's sources
 
